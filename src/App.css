@@ -1,0 +1,80 @@
+/* Global styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background: white !important;
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+.nav-link {
+  margin: 0 10px;
+  font-weight: 500;
+  color: #333 !important;
+}
+.nav-link:hover {
+  color: #e91e63 !important;
+}
+.btn-danger {
+  background-color: #e91e63;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: url("./images/ayodhya.webp") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(41, 29, 29, 0.3);
+}
+.hero h5 {
+  font-size: 1rem;
+  font-weight: 300;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+.hero .text-danger {
+  color: #e91e63 !important;
+}
+.form-box {
+  background-color: #ffe6f0; 
+}
+.box {
+  background-color: #ffe6f0; 
+}
+
+/* Smooth hover animation for text */
+.hover-text {
+  transition: color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-text:hover {
+  color: #e63946 !important;  
+  transform: translateX(5px); 
+}
+.about-text h2 {
+  transition: color 0.3s ease;
+}
+
+.about-text h2:hover {
+  color: #ff4d6d;
+}

@@ -1,0 +1,16 @@
+.hero {
+  height: 100vh;
+  background: url("../images/ayodhya.webp") center/cover no-repeat;
+  position: relative;
+}
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero h1, .hero h5 {
+  position: relative;
+  z-index: 2;
+}
